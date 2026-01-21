@@ -1,0 +1,4 @@
+FabricDenim0033k/FabricDenim0033k.zip filter=lfs diff=lfs merge=lfs -text
+FabricDenim0033k.zip filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
